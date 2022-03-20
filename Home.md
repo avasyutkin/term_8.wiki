@@ -13,11 +13,11 @@
 
 ## Запуск проекта
 1. Клонировать репозиторий:  
-``` 
-git clone https://github.com/avasyutkin/term_8.git  
-```
+   ``` 
+   git clone https://github.com/avasyutkin/term_8.git  
+   ```
 
 2. Установить зависимости:
-``` 
-в процессе
-```
+   ``` 
+   в процессе
+   ```
