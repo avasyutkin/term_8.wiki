@@ -53,4 +53,4 @@
 ## Правила работы с репозиторием
 
 ### Структура репозитория 
-![](https://drive.google.com/file/d/1RS1K_TECrXZtnsTVORarxOgBfCEKk3sg/view?usp=sharing)
+![image](https://vk.com/doc249783650_626303668?hash=3e3a5342fd87fb682f&dl=e4d6e5926d8a3001bd)
